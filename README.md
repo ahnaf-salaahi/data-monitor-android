@@ -20,11 +20,13 @@ Data Monitor is a lightweight, Android-only data allowance and network-usage mon
 
 ## Screenshots
 
-| Dashboard | Packages | Large widget | Setup |
-|---|---|---|---|
-| _Screenshot coming soon_ | _Screenshot coming soon_ | _Screenshot coming soon_ | _Screenshot coming soon_ |
+| Dashboard | Packages | Large widget |
+|---|---|---|
+| ![Dashboard setup and connection view](docs/screenshots/Dashboard.png) | ![SIM package management](docs/screenshots/Packages.png) | ![Large responsive home-screen widget](docs/screenshots/Large-Widget.png) |
 
-Place final images in `docs/screenshots/` before a stable release.
+| History | Settings |
+|---|---|
+| ![Usage and package history](docs/screenshots/History.png) | ![Permission and notification settings](docs/screenshots/Settings.png) |
 
 ## Android support
 

@@ -1,11 +1,11 @@
-# Screenshot placeholders
+# Screenshots
 
-Before the stable release, add redacted PNG screenshots for:
+This directory contains redacted screenshots used by the main README:
 
 - Dashboard
-- Packages and full-screen package form
+- Packages
 - History
 - Settings/setup
-- Large widget
+- Large responsive widget
 
-Do not include phone numbers, subscription identifiers, private SSIDs, notifications, or other personal information.
+Future screenshots must not include phone numbers, subscription identifiers, private SSIDs, notifications, credentials, or other personal information.
