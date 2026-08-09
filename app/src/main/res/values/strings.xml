@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Data Monitor</string>
+    <string name="widget_description">Current connection and data allowance</string>
+</resources>
